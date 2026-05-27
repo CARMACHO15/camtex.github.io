@@ -1,0 +1,6 @@
+{
+  "name": "AdmiCamtex - Estampado",
+  "description": "Planificador de planta industrial y control de producción para Textiles Camones S.A., con control de turnos automáticos y cargador de OPs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
